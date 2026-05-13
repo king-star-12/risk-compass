@@ -1,0 +1,33 @@
+{
+  "name": "@clustral/risk-compass",
+  "version": "0.1.0",
+  "description": "Open-source AI Risk Compass — multi-jurisdiction classification (EU AI Act · NIST AI RMF · ISO/IEC 42001 · DPDP · GDPR · sector overlays) as a deterministic, rule-based scoring matrix. From Clustral AI Labs.",
+  "main": "dist/index.js",
+  "module": "dist/index.mjs",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "node --test tests/"
+  },
+  "keywords": [
+    "ai", "risk", "governance", "eu-ai-act", "nist-ai-rmf",
+    "iso-42001", "gdpr", "dpdp", "compliance", "classifier"
+  ],
+  "license": "MIT",
+  "author": "Clustral AI Labs Pvt. Ltd. <business@clustralai.com> (https://www.clustralai.com)",
+  "homepage": "https://www.clustralai.com/#compass",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/king-star-12/risk-compass.git"
+  },
+  "bugs": { "url": "https://github.com/king-star-12/risk-compass/issues" },
+  "devDependencies": { "typescript": "^5.6.0" },
+  "engines": { "node": ">=18" }
+}
